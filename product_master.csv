@@ -1,0 +1,161 @@
+product_id,product_name,category,brand,product_price
+P0001,iPhone 16 128GB,Smartphones,Apple,56441.04
+P0002,iPhone 16 Pro,Smartphones,Apple,64662.49
+P0003,iPhone 15,Smartphones,Apple,67327.64
+P0004,iPhone 15 Plus,Smartphones,Apple,70589.62
+P0005,iPhone SE,Smartphones,Apple,71689.57
+P0006,Galaxy S25,Smartphones,Samsung,39201.41
+P0007,Galaxy S25 Ultra,Smartphones,Samsung,41706.84
+P0008,Galaxy S24,Smartphones,Samsung,48733.22
+P0009,Galaxy A56,Smartphones,Samsung,50404.56
+P0010,Galaxy M55,Smartphones,Samsung,53932.28
+P0011,OnePlus 13,Smartphones,OnePlus,30805.13
+P0012,OnePlus 13R,Smartphones,OnePlus,36986.94
+P0013,OnePlus Nord 5,Smartphones,OnePlus,38832.45
+P0014,OnePlus 12,Smartphones,OnePlus,38752.23
+P0015,OnePlus Nord CE,Smartphones,OnePlus,41024.48
+P0016,Inspiron 14,Laptops,Dell,51242.13
+P0017,Inspiron 15,Laptops,Dell,55927.57
+P0018,XPS 13,Laptops,Dell,61260.92
+P0019,Latitude 5450,Laptops,Dell,64557.64
+P0020,G15 Gaming,Laptops,Dell,67542.99
+P0021,Pavilion 14,Laptops,HP,56520.6
+P0022,Victus 15,Laptops,HP,57388.56
+P0023,Envy x360,Laptops,HP,62506.58
+P0024,ProBook 440,Laptops,HP,67091.26
+P0025,Omen 16,Laptops,HP,71781.28
+P0026,IdeaPad Slim 5,Laptops,Lenovo,52608.09
+P0027,ThinkPad E14,Laptops,Lenovo,52697.98
+P0028,Legion 5,Laptops,Lenovo,58368.25
+P0029,Yoga 7,Laptops,Lenovo,62572.97
+P0030,LOQ Gaming,Laptops,Lenovo,62907.99
+P0031,WH-1000XM5,Headphones,Sony,9969.05
+P0032,WF-1000XM5,Headphones,Sony,10164.63
+P0033,CH720N,Headphones,Sony,10758.06
+P0034,ULT Wear,Headphones,Sony,12538.66
+P0035,WI-C100,Headphones,Sony,13278.76
+P0036,Rockerz 450,Headphones,boAt,1871.85
+P0037,Airdopes 141,Headphones,boAt,1893.02
+P0038,Nirvana Ion,Headphones,boAt,1979.49
+P0039,Immortal IM1000D,Headphones,boAt,2240.53
+P0040,BassHeads 100,Headphones,boAt,2318.83
+P0041,Crystal 4K 43,Smart TVs,Samsung,40674.6
+P0042,QLED 55,Smart TVs,Samsung,45734.92
+P0043,Neo QLED 65,Smart TVs,Samsung,46458.82
+P0044,The Frame 50,Smart TVs,Samsung,54128.47
+P0045,Crystal 4K 55,Smart TVs,Samsung,53865.66
+P0046,UHD 43,Smart TVs,LG,48502.63
+P0047,OLED C4 55,Smart TVs,LG,49947.92
+P0048,NanoCell 50,Smart TVs,LG,54636.39
+P0049,QLED 55,Smart TVs,LG,58270.92
+P0050,UHD 55,Smart TVs,LG,59652.16
+P0051,Front Load 8kg,Washing Machines,LG,29476.59
+P0052,Top Load 7kg,Washing Machines,LG,30855.45
+P0053,Front Load 9kg,Washing Machines,LG,33454.3
+P0054,Washer Dryer 10kg,Washing Machines,LG,35342.41
+P0055,Top Load 8kg,Washing Machines,LG,36372.86
+P0056,EcoBubble 8kg,Washing Machines,Samsung,31038.75
+P0057,Top Load 7kg,Washing Machines,Samsung,30198.57
+P0058,AI Front Load 9kg,Washing Machines,Samsung,32745.54
+P0059,Washer Dryer 12kg,Washing Machines,Samsung,34362.82
+P0060,Top Load 8kg,Washing Machines,Samsung,37531.19
+P0061,1.5T Inverter 3 Star,Air Conditioners,Daikin,38016.78
+P0062,1.5T Inverter 5 Star,Air Conditioners,Daikin,40285.34
+P0063,1T Inverter 3 Star,Air Conditioners,Daikin,45725.07
+P0064,2T Inverter 3 Star,Air Conditioners,Daikin,46326.74
+P0065,1.8T Inverter 5 Star,Air Conditioners,Daikin,48790.39
+P0066,1.5T Dual Inverter,Air Conditioners,LG,40389.21
+P0067,1.5T AI 5 Star,Air Conditioners,LG,41360.53
+P0068,1T Dual Inverter,Air Conditioners,LG,47540.77
+P0069,2T Dual Inverter,Air Conditioners,LG,46915.3
+P0070,1.5T Hot Cold,Air Conditioners,LG,54325.75
+P0071,iPad 10th Gen,Tablets,Apple,44055.67
+P0072,iPad Air M2,Tablets,Apple,44193.32
+P0073,iPad Pro M4,Tablets,Apple,46308.72
+P0074,iPad Mini,Tablets,Apple,53640.4
+P0075,iPad Air 13,Tablets,Apple,56195.66
+P0076,Galaxy Tab S10,Tablets,Samsung,37087.63
+P0077,Galaxy Tab S9 FE,Tablets,Samsung,39913.59
+P0078,Galaxy Tab A9,Tablets,Samsung,39485.8
+P0079,Galaxy Tab S9,Tablets,Samsung,43377.25
+P0080,Galaxy Tab S10 Ultra,Tablets,Samsung,44949.82
+P0081,Apple Watch Series 10,Wearables,Apple,27401.93
+P0082,Apple Watch Ultra 2,Wearables,Apple,28554.55
+P0083,Apple Watch SE,Wearables,Apple,29538.87
+P0084,AirTag 4 Pack,Wearables,Apple,30603.39
+P0085,AirPods Pro 2,Wearables,Apple,33315.14
+P0086,Galaxy Watch 7,Wearables,Samsung,19260.44
+P0087,Galaxy Watch Ultra,Wearables,Samsung,21671.05
+P0088,Galaxy Fit 3,Wearables,Samsung,22890.14
+P0089,Galaxy Buds 3 Pro,Wearables,Samsung,24929.31
+P0090,Galaxy Ring,Wearables,Samsung,25373.32
+P0091,iPhone 16 128GB Special Edition,Smartphones,Apple,60391.91
+P0092,iPhone 16 Pro Special Edition,Smartphones,Apple,69188.86
+P0093,iPhone 15 Special Edition,Smartphones,Apple,72040.57
+P0094,iPhone 15 Plus Special Edition,Smartphones,Apple,75530.89
+P0095,iPhone SE Special Edition,Smartphones,Apple,76707.84
+P0096,Galaxy S25 Special Edition,Smartphones,Samsung,41945.51
+P0097,Galaxy S25 Ultra Special Edition,Smartphones,Samsung,44626.32
+P0098,Galaxy S24 Special Edition,Smartphones,Samsung,52144.55
+P0099,Galaxy A56 Special Edition,Smartphones,Samsung,53932.88
+P0100,Galaxy M55 Special Edition,Smartphones,Samsung,57707.54
+P0101,OnePlus 13 Special Edition,Smartphones,OnePlus,32961.49
+P0102,OnePlus 13R Special Edition,Smartphones,OnePlus,39576.03
+P0103,OnePlus Nord 5 Special Edition,Smartphones,OnePlus,41550.72
+P0104,OnePlus 12 Special Edition,Smartphones,OnePlus,41464.89
+P0105,OnePlus Nord CE Special Edition,Smartphones,OnePlus,43896.19
+P0106,Inspiron 14 Special Edition,Laptops,Dell,54829.08
+P0107,Inspiron 15 Special Edition,Laptops,Dell,59842.5
+P0108,XPS 13 Special Edition,Laptops,Dell,65549.18
+P0109,Latitude 5450 Special Edition,Laptops,Dell,69076.67
+P0110,G15 Gaming Special Edition,Laptops,Dell,72271.0
+P0111,Pavilion 14 Special Edition,Laptops,HP,60477.04
+P0112,Victus 15 Special Edition,Laptops,HP,61405.76
+P0113,Envy x360 Special Edition,Laptops,HP,66882.04
+P0114,ProBook 440 Special Edition,Laptops,HP,71787.65
+P0115,Omen 16 Special Edition,Laptops,HP,76805.97
+P0116,IdeaPad Slim 5 Special Edition,Laptops,Lenovo,56290.66
+P0117,ThinkPad E14 Special Edition,Laptops,Lenovo,56386.84
+P0118,Legion 5 Special Edition,Laptops,Lenovo,62454.03
+P0119,Yoga 7 Special Edition,Laptops,Lenovo,66953.08
+P0120,LOQ Gaming Special Edition,Laptops,Lenovo,67311.55
+P0121,WH-1000XM5 Special Edition,Headphones,Sony,10666.88
+P0122,WF-1000XM5 Special Edition,Headphones,Sony,10876.15
+P0123,CH720N Special Edition,Headphones,Sony,11511.12
+P0124,ULT Wear Special Edition,Headphones,Sony,13416.37
+P0125,WI-C100 Special Edition,Headphones,Sony,14208.27
+P0126,Rockerz 450 Special Edition,Headphones,boAt,2002.88
+P0127,Airdopes 141 Special Edition,Headphones,boAt,2025.53
+P0128,Nirvana Ion Special Edition,Headphones,boAt,2118.05
+P0129,Immortal IM1000D Special Edition,Headphones,boAt,2397.37
+P0130,BassHeads 100 Special Edition,Headphones,boAt,2481.15
+P0131,Crystal 4K 43 Special Edition,Smart TVs,Samsung,43521.82
+P0132,QLED 55 Special Edition,Smart TVs,Samsung,48936.36
+P0133,Neo QLED 65 Special Edition,Smart TVs,Samsung,49710.94
+P0134,The Frame 50 Special Edition,Smart TVs,Samsung,57917.46
+P0135,Crystal 4K 55 Special Edition,Smart TVs,Samsung,57636.26
+P0136,UHD 43 Special Edition,Smart TVs,LG,51897.81
+P0137,OLED C4 55 Special Edition,Smart TVs,LG,53444.27
+P0138,NanoCell 50 Special Edition,Smart TVs,LG,58460.94
+P0139,QLED 55 Special Edition,Smart TVs,LG,62349.88
+P0140,UHD 55 Special Edition,Smart TVs,LG,63827.81
+P0141,Front Load 8kg Special Edition,Washing Machines,LG,31539.95
+P0142,Top Load 7kg Special Edition,Washing Machines,LG,33015.33
+P0143,Front Load 9kg Special Edition,Washing Machines,LG,35796.1
+P0144,Washer Dryer 10kg Special Edition,Washing Machines,LG,37816.38
+P0145,Top Load 8kg Special Edition,Washing Machines,LG,38918.96
+P0146,EcoBubble 8kg Special Edition,Washing Machines,Samsung,33211.46
+P0147,Top Load 7kg Special Edition,Washing Machines,Samsung,32312.47
+P0148,AI Front Load 9kg Special Edition,Washing Machines,Samsung,35037.73
+P0149,Washer Dryer 12kg Special Edition,Washing Machines,Samsung,36768.22
+P0150,Top Load 8kg Special Edition,Washing Machines,Samsung,40158.37
+P0151,1.5T Inverter 3 Star Special Edition,Air Conditioners,Daikin,40677.95
+P0152,1.5T Inverter 5 Star Special Edition,Air Conditioners,Daikin,43105.31
+P0153,1T Inverter 3 Star Special Edition,Air Conditioners,Daikin,48925.82
+P0154,2T Inverter 3 Star Special Edition,Air Conditioners,Daikin,49569.61
+P0155,1.8T Inverter 5 Star Special Edition,Air Conditioners,Daikin,52205.72
+P0156,1.5T Dual Inverter Special Edition,Air Conditioners,LG,43216.45
+P0157,1.5T AI 5 Star Special Edition,Air Conditioners,LG,44255.77
+P0158,1T Dual Inverter Special Edition,Air Conditioners,LG,50868.62
+P0159,2T Dual Inverter Special Edition,Air Conditioners,LG,50199.37
+P0160,1.5T Hot Cold Special Edition,Air Conditioners,LG,58128.55
